@@ -5,4 +5,5 @@ Backed(class CoolElement extends HTMLElement {
     this.root = this.attachShadow({mode: 'open'});
   }
 });
+
 ```
