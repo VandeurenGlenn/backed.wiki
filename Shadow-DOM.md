@@ -5,5 +5,13 @@ Backed(class CoolElement extends HTMLElement {
     this.root = this.attachShadow({mode: 'open'});
     this.root.innerHTML = '<slot></slot>';
   }
+  
+  connected() {
+    this.innerHTML = 'Hello world!';
+  }
+
+  ready() {
+    // Backed is finished, all properties & attributes are set
+  }
 });
 ```
