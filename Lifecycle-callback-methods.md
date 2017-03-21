@@ -2,7 +2,10 @@
 
 | Name                                               | Called when                                 |
 | -------------------------------------------------- | ------------------------------------------- |
-
+| created                                            | an instance of the element is created (upgraded) |
+| connected                                          |	an instance was inserted into the document |
+| disconnected                                       |	an instance was removed from the document  |
+ 
 ## Custom Elements V1
 
 | Name                                               | Called when                                 |
